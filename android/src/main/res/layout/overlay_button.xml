@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="70dp"
+    android:layout_height="70dp">
+
+    <ImageButton
+        android:id="@+id/overlay_button"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:background="@drawable/overlay_button_background"
+        android:src="@drawable/ic_camera"
+        android:scaleType="centerInside"
+        android:padding="16dp"
+        android:contentDescription="Screenshot Button"
+        android:elevation="8dp" />
+
+</FrameLayout>

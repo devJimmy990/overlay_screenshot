@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Overlay Screenshot</string>
+    <string name="notification_title">خدمة لقط الشاشة</string>
+    <string name="notification_content">الخدمة شغالة دلوقتي - اضغط على الزرار لالتقاط الشاشة</string>
+    <string name="channel_name">خدمة لقط الشاشة</string>
+    <string name="channel_description">إشعار دائم لإبقاء الخدمة نشطة في الخلفية</string>
+</resources>
